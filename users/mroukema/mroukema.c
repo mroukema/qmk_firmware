@@ -53,7 +53,7 @@ bool process_record_user(uint16_t keycode, keyrecord_t *record) {
         #endif
         case TO_DEFAULT:
             layer_clear();
-            layer_move(default_layer_state);
+            layer_move(get_highest_layer(default_layer_state));
             return false;
         default:
             process_custom_shifted_keys(keycode, record);
