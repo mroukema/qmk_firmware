@@ -1,0 +1,32 @@
+{
+    "keyboard_name": "chrumm_trackball",
+    "maintainer": "demibyte",
+    "manufacturer": "demibyte",
+    "development_board": "elite_pi",
+    "processor": "RP2040",
+    "bootloader": "rp2040",
+    "diode_direction": "ROW2COL",
+    "ws2812": {
+        "pin": "GP23"
+    },
+    "usb": {
+        "vid": "0xFEED",
+        "pid": "0x7101",
+        "device_version": "1.0.0"
+    },
+    "features": {
+        "bootmagic": true,
+        "command": false,
+        "console": false,
+        "extrakey": true,
+        "nkro": true,
+        "rgb_matrix": false,
+        "rgblight": false,
+        "backlight": false,
+        "audio": false,
+        "pointing_device": true
+    },
+    "oneshot": {
+        "timeout": 3000
+    }
+}
