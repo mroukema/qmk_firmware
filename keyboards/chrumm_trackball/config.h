@@ -35,5 +35,5 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>
 #define PMW33XX_CS_PIN GP13
 #define PMW33XX_LIFTOFF_DISTANCE 0x02
 
-#define ROTATIONAL_TRANSFORM_ANGLE 20
+#define ROTATIONAL_TRANSFORM_ANGLE 23
 
