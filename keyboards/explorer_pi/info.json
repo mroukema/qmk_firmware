@@ -1,0 +1,24 @@
+{
+    "keyboard_name": "Explorer Pi",
+    "manufacturer": "demibyte",
+    "maintainer": "mroukema",
+    "url": "https://github.com/DreaM117er/Explorer-Keyboard-RxCT",
+    "development_board": "elite_pi",
+    "diode_direction": "COL2ROW",
+    "usb": {
+        "vid": "0xFEED"
+    },
+    "features": {
+        "bootmagic": true,
+        "extrakey": true,
+        "mousekey": true,
+        "nkro": true
+    },
+    "split": {
+        "enabled": true,
+        "serial": {
+            "driver": "vendor",
+            "pin": "GP1"
+        }
+    }
+}
